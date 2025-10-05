@@ -1,0 +1,22 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Task 14", "Task 14\Task 14.csproj", "{AD41AAC6-73C0-4599-A0FB-8465CD2A3540}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Task 2", "Task 2\Task 2.csproj", "{6E151191-1297-456D-B129-3C0A89932D18}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{AD41AAC6-73C0-4599-A0FB-8465CD2A3540}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{AD41AAC6-73C0-4599-A0FB-8465CD2A3540}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{AD41AAC6-73C0-4599-A0FB-8465CD2A3540}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{AD41AAC6-73C0-4599-A0FB-8465CD2A3540}.Release|Any CPU.Build.0 = Release|Any CPU
+		{6E151191-1297-456D-B129-3C0A89932D18}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6E151191-1297-456D-B129-3C0A89932D18}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6E151191-1297-456D-B129-3C0A89932D18}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6E151191-1297-456D-B129-3C0A89932D18}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
